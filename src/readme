@@ -1,0 +1,13 @@
+# Interior Design Website
+
+Modern React + Firebase + Tailwind project.
+
+## Features
+- Admin Panel
+- Gallery Upload
+- Apple-style UI
+- Firebase Integration
+
+## Run Project
+npm install
+npm run dev
